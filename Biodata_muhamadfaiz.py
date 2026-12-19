@@ -1,3 +1,3 @@
 ﻿nama = "Muhamad Faiz"
-role = "Frontend Developer"
+role = "Backend Developer"
 kota = "Magelang"
