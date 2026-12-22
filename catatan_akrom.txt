@@ -1,2 +1,1 @@
-Baris 1: Latihan Git
-Baris sementara reset
+Baris 1: Versi fitur-merge
