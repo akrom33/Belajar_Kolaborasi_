@@ -1,2 +1,3 @@
 Baris 1: Latihan Git
 Baris sementara reset
+Baris salah untuk revert
