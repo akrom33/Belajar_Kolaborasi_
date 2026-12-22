@@ -1,1 +1,2 @@
 Baris 1: Latihan Git
+Baris sementara reset
