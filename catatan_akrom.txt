@@ -1,5 +1,1 @@
-<<<<<<< HEAD
 Baris 1: Versi main
-=======
-Baris 1: Versi fitur-merge
->>>>>>> fitur-merge
